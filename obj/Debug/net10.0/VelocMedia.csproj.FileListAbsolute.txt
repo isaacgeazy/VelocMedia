@@ -1,0 +1,14 @@
+C:\Users\Isaac\Estudos\VelocMedia\bin\Debug\net10.0\VelocMedia.exe
+C:\Users\Isaac\Estudos\VelocMedia\bin\Debug\net10.0\VelocMedia.deps.json
+C:\Users\Isaac\Estudos\VelocMedia\bin\Debug\net10.0\VelocMedia.runtimeconfig.json
+C:\Users\Isaac\Estudos\VelocMedia\bin\Debug\net10.0\VelocMedia.dll
+C:\Users\Isaac\Estudos\VelocMedia\bin\Debug\net10.0\VelocMedia.pdb
+C:\Users\Isaac\Estudos\VelocMedia\obj\Debug\net10.0\VelocMedia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isaac\Estudos\VelocMedia\obj\Debug\net10.0\VelocMedia.AssemblyInfoInputs.cache
+C:\Users\Isaac\Estudos\VelocMedia\obj\Debug\net10.0\VelocMedia.AssemblyInfo.cs
+C:\Users\Isaac\Estudos\VelocMedia\obj\Debug\net10.0\VelocMedia.csproj.CoreCompileInputs.cache
+C:\Users\Isaac\Estudos\VelocMedia\obj\Debug\net10.0\VelocMedia.dll
+C:\Users\Isaac\Estudos\VelocMedia\obj\Debug\net10.0\refint\VelocMedia.dll
+C:\Users\Isaac\Estudos\VelocMedia\obj\Debug\net10.0\VelocMedia.pdb
+C:\Users\Isaac\Estudos\VelocMedia\obj\Debug\net10.0\VelocMedia.genruntimeconfig.cache
+C:\Users\Isaac\Estudos\VelocMedia\obj\Debug\net10.0\ref\VelocMedia.dll
